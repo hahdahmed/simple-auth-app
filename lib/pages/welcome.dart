@@ -1,0 +1,94 @@
+// ignore_for_file: sort_child_properties_last, deprecated_member_use
+
+import 'package:flutter/material.dart';
+import 'package:flutter_svg/svg.dart';
+
+class Welcome extends StatelessWidget {
+  const Welcome({super.key});
+
+  @override
+  Widget build(BuildContext context) {
+    return SafeArea(
+      child: Scaffold(
+        body: SizedBox(
+          height: double.infinity,
+          width: double.infinity,
+          child: Stack(
+            children: [
+              SizedBox(
+                width: double.infinity,
+                child: Column(
+                  children: [
+                    SizedBox(height: 30),
+                    Text(
+                      "welcome",
+                      style: TextStyle(fontSize: 30, fontFamily: "myfont"),
+                    ),
+                    SizedBox(height: 30),
+                    SvgPicture.asset("assets/icons/chat.svg"),
+                    ElevatedButton(
+                      onPressed: () {
+                        Navigator.pushNamed(context, "/login");
+                      },
+                      child: Text(
+                        "login",
+                        style: TextStyle(fontSize: 24, color: Colors.white),
+                      ),
+                      style: ButtonStyle(
+                        backgroundColor: MaterialStateProperty.all(
+                          Colors.purple,
+                        ),
+                        padding: MaterialStateProperty.all(
+                          EdgeInsets.symmetric(horizontal: 79, vertical: 10),
+                        ),
+                        shape: MaterialStateProperty.all(
+                          RoundedRectangleBorder(
+                            borderRadius: BorderRadius.circular(27),
+                          ),
+                        ),
+                      ),
+                    ),
+                    SizedBox(height: 22),
+
+                    ElevatedButton(
+                      onPressed: () {
+                        Navigator.pushNamed(context, "/signup");
+                      },
+                      child: Text(
+                        "signup",
+                        style: TextStyle(fontSize: 17, color: Colors.grey[850]),
+                      ),
+                      style: ButtonStyle(
+                        backgroundColor: MaterialStateProperty.all(
+                          Colors.purple[100],
+                        ),
+                        padding: MaterialStateProperty.all(
+                          EdgeInsets.symmetric(horizontal: 77, vertical: 13),
+                        ),
+                        shape: MaterialStateProperty.all(
+                          RoundedRectangleBorder(
+                            borderRadius: BorderRadius.circular(27),
+                          ),
+                        ),
+                      ),
+                    ),
+                    SizedBox(height: 22),
+                  ],
+                ),
+              ),
+              Positioned(
+                left: 0,
+                child: Image.asset("assets/images/main_top.png", width: 111),
+              ),
+
+              Positioned(
+                bottom: 0,
+                child: Image.asset("assets/images/main_bottom.png", width: 111),
+              ),
+            ],
+          ),
+        ),
+      ),
+    );
+  }
+}
