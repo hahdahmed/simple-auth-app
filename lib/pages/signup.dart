@@ -24,7 +24,7 @@ class _SignupState extends State<Signup> {
                 width: double.infinity,
                 child: Column(
                   children: [
-                    SizedBox(height: 20),
+                    SizedBox(height: 50),
 
                     Text(
                       "SIGNUP",
@@ -35,11 +35,11 @@ class _SignupState extends State<Signup> {
                       ),
                     ),
 
-                    SizedBox(height: 20),
+                    SizedBox(height: 50),
 
                     SvgPicture.asset("assets/icons/signup.svg", height: 220),
 
-                    SizedBox(height: 25),
+                    SizedBox(height: 40),
                     /////////////////////////// email
                     Container(
                       decoration: BoxDecoration(
@@ -75,7 +75,7 @@ class _SignupState extends State<Signup> {
                         ),
                       ),
                     ),
-                    SizedBox(height: 10),
+                    SizedBox(height: 30),
                     ////////////////////// elevation buttom
                     ElevatedButton(
                       onPressed: () {},
@@ -99,7 +99,7 @@ class _SignupState extends State<Signup> {
                       ),
                     ),
 
-                    SizedBox(height: 10),
+                    SizedBox(height: 20),
 
                     Row(
                       mainAxisAlignment: MainAxisAlignment.center,

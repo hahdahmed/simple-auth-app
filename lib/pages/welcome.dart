@@ -19,13 +19,16 @@ class Welcome extends StatelessWidget {
                 width: double.infinity,
                 child: Column(
                   children: [
-                    SizedBox(height: 30),
+                    SizedBox(height: 50),
                     Text(
                       "welcome",
                       style: TextStyle(fontSize: 30, fontFamily: "myfont"),
                     ),
-                    SizedBox(height: 30),
+                    SizedBox(height: 50),
                     SvgPicture.asset("assets/icons/chat.svg"),
+
+                    SizedBox(height: 50),
+
                     ElevatedButton(
                       onPressed: () {
                         Navigator.pushNamed(context, "/login");

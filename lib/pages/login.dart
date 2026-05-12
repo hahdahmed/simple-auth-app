@@ -24,7 +24,7 @@ class _LoginState extends State<Login> {
                 width: double.infinity,
                 child: Column(
                   children: [
-                    SizedBox(height: 20),
+                    SizedBox(height: 50),
 
                     Text(
                       "LOGIN",
@@ -35,11 +35,11 @@ class _LoginState extends State<Login> {
                       ),
                     ),
 
-                    SizedBox(height: 20),
+                    SizedBox(height: 50),
 
                     SvgPicture.asset("assets/icons/login.svg", width: 288),
 
-                    SizedBox(height: 35),
+                    SizedBox(height: 50),
                     /////////////////////////// email
                     Container(
                       decoration: BoxDecoration(
@@ -75,10 +75,12 @@ class _LoginState extends State<Login> {
                         ),
                       ),
                     ),
-                    SizedBox(height: 17),
+                    SizedBox(height: 30),
                     ////////////////////// elevation buttom
                     ElevatedButton(
-                      onPressed: () {},
+                      onPressed: () {
+                        Navigator.pushNamed(context, "/home");
+                      },
                       child: Text(
                         "LOGIN",
                         style: TextStyle(fontSize: 24, color: Colors.white),
@@ -99,7 +101,7 @@ class _LoginState extends State<Login> {
                       ),
                     ),
 
-                    SizedBox(height: 17),
+                    SizedBox(height: 30),
 
                     Row(
                       mainAxisAlignment: MainAxisAlignment.center,
